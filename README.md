@@ -1,6 +1,6 @@
 <h1 align="center">Mohammed Amine Es-salhi</h1>
 <p align="center">
-  <strong>Full-Stack Developer | 42 Student</strong>
+  <strong>Software Engineer Graduate from 1337 (42 Network) | Full-Stack Web Developer Intern at Menara Prefa</strong>
 </p>
 
 <p align="center">
@@ -9,11 +9,12 @@
 
 ## About Me
 
-I'm a full-stack developer from Morocco studying software engineering at **42 School**, where I focus on low-level systems programming alongside modern web development.
+I'm a Software Engineer graduate from **1337 (42 Network)** in Morocco, currently working as a **Full-Stack Web Developer Intern at Menara Prefa**, bridging low-level systems engineering with modern web development.
 
-- 🔭 Currently progressing through the **42 School Curriculum**
-- 🌱 Deepening my skills in **C, C++, and modern full-stack web technologies**
-- 🎮 Building **raycasting-based 3D game engines** and full-stack web applications
+- 🎓 Software Engineer graduate from **1337 (42 Network)**
+- 💼 Full-Stack Web Developer Intern at **Menara Prefa**
+- 🌱 Experienced in **C, C++, and modern full-stack web technologies**
+- 🎮 Built **raycasting-based 3D game engines** and full-stack web applications
 - 🤝 Open to collaborating on interesting open-source and engineering projects
 
 ## Connect With Me
