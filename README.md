@@ -17,7 +17,7 @@
   <a href="https://instagram.com/___essalhi">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Pilot-61&style=flat-square&color=0e75b6" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Pilot-61&label=Views&color=0e75b6&style=flat-square" alt="Profile views" />
 </p>
 
 <p align="center">
