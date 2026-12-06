@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Animated developer workspace illustration">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Animated developer workspace illustration">
   <defs>
     <!-- Background grid -->
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
@@ -6,13 +6,13 @@
     </pattern>
 
     <!-- Ambient screen glow -->
-    <radialGradient id="main-glow" cx="50%" cy="46%" r="48%">
+    <radialGradient id="main-glow" cx="50%" cy="42%" r="48%">
       <stop offset="0%" stop-color="#4d92d3" stop-opacity="0.22"/>
       <stop offset="55%" stop-color="#8a61ff" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#0f1322" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="side-glow" cx="22%" cy="50%" r="28%">
+    <radialGradient id="side-glow" cx="22%" cy="46%" r="28%">
       <stop offset="0%" stop-color="#3fb950" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#0f1322" stop-opacity="0"/>
     </radialGradient>
@@ -33,247 +33,240 @@
     </linearGradient>
 
     <clipPath id="banner-clip">
-      <rect width="800" height="400" rx="12"/>
+      <rect width="800" height="300" rx="12"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#banner-clip)">
     <!-- Base Background -->
-    <rect width="800" height="400" fill="#0f1322"/>
-    <rect width="800" height="400" fill="url(#grid)"/>
-    <rect width="800" height="400" fill="url(#main-glow)"/>
-    <rect width="800" height="400" fill="url(#side-glow)"/>
+    <rect width="800" height="300" fill="#0f1322"/>
+    <rect width="800" height="300" fill="url(#grid)"/>
+    <rect width="800" height="300" fill="url(#main-glow)"/>
+    <rect width="800" height="300" fill="url(#side-glow)"/>
 
     <!-- Subtle Desk Legs -->
-    <rect x="105" y="344" width="14" height="56" fill="#161a2e"/>
-    <rect x="681" y="344" width="14" height="56" fill="#161a2e"/>
+    <rect x="105" y="272" width="14" height="28" fill="#161a2e"/>
+    <rect x="681" y="272" width="14" height="28" fill="#161a2e"/>
 
     <!-- Desk Top Surface (perspective) -->
-    <polygon points="85,290 715,290 745,332 55,332" fill="url(#desk-surface)"/>
-    <rect x="55" y="332" width="690" height="12" rx="3" fill="#2a3154"/>
-    <rect x="55" y="344" width="690" height="4" fill="#121629" opacity="0.6"/>
+    <polygon points="85,218 715,218 745,260 55,260" fill="url(#desk-surface)"/>
+    <rect x="55" y="260" width="690" height="12" rx="3" fill="#2a3154"/>
+    <rect x="55" y="272" width="690" height="4" fill="#121629" opacity="0.6"/>
 
     <!-- Desk Mat -->
-    <polygon points="245,299 565,299 580,326 230,326" fill="#131729" stroke="#283052" stroke-width="1"/>
+    <polygon points="245,227 565,227 580,254 230,254" fill="#131729" stroke="#283052" stroke-width="1"/>
 
     <!-- Left Secondary Monitor (Terminal) -->
     <g id="terminal-monitor">
-      <!-- Stand -->
-      <rect x="157" y="252" width="22" height="36" fill="#111526"/>
-      <rect x="136" y="286" width="64" height="7" rx="3" fill="#1a1f36"/>
-      <!-- Frame -->
-      <rect x="82" y="130" width="172" height="124" rx="6" fill="#0b0e1a" stroke="#283052" stroke-width="1.5"/>
-      <rect x="90" y="138" width="156" height="106" rx="3" fill="url(#screen-bg)"/>
+      <rect x="157" y="180" width="22" height="36" fill="#111526"/>
+      <rect x="136" y="214" width="64" height="7" rx="3" fill="#1a1f36"/>
+      <rect x="82" y="62" width="172" height="120" rx="6" fill="#0b0e1a" stroke="#283052" stroke-width="1.5"/>
+      <rect x="90" y="70" width="156" height="102" rx="3" fill="url(#screen-bg)"/>
       <!-- Window Header -->
-      <rect x="90" y="138" width="156" height="14" rx="2" fill="#111526"/>
-      <circle cx="99" cy="145" r="2.5" fill="#ff5f56"/>
-      <circle cx="107" cy="145" r="2.5" fill="#ffbd2e"/>
-      <circle cx="115" cy="145" r="2.5" fill="#27c93f"/>
-      <text x="148" y="148" font-family="monospace" font-size="7" fill="#6b7699">zsh — 42</text>
+      <rect x="90" y="70" width="156" height="14" rx="2" fill="#111526"/>
+      <circle cx="99" cy="77" r="2.5" fill="#ff5f56"/>
+      <circle cx="107" cy="77" r="2.5" fill="#ffbd2e"/>
+      <circle cx="115" cy="77" r="2.5" fill="#27c93f"/>
+      <text x="148" y="80" font-family="monospace" font-size="7" fill="#6b7699">zsh — 42</text>
 
       <!-- Terminal Output Lines -->
-      <text x="98" y="166" font-family="monospace" font-size="8" fill="#3fb950">$</text>
-      <rect x="108" y="160" width="66" height="4" rx="1.5" fill="#c9d1d9" opacity="0.85">
+      <text x="98" y="98" font-family="monospace" font-size="8" fill="#3fb950">$</text>
+      <rect x="108" y="92" width="66" height="4" rx="1.5" fill="#c9d1d9" opacity="0.85">
         <animate attributeName="width" values="10;66;66" dur="3s" begin="0s" repeatCount="indefinite"/>
       </rect>
-      <rect x="98" y="174" width="96" height="3.5" rx="1.5" fill="#4d92d3" opacity="0.75">
+      <rect x="98" y="106" width="96" height="3.5" rx="1.5" fill="#4d92d3" opacity="0.75">
         <animate attributeName="width" values="0;96;96" dur="3s" begin="0.4s" repeatCount="indefinite"/>
       </rect>
-      <rect x="98" y="185" width="78" height="3.5" rx="1.5" fill="#3fb950" opacity="0.7">
+      <rect x="98" y="117" width="78" height="3.5" rx="1.5" fill="#3fb950" opacity="0.7">
         <animate attributeName="width" values="0;78;78" dur="3s" begin="0.8s" repeatCount="indefinite"/>
       </rect>
-      <rect x="98" y="196" width="112" height="3.5" rx="1.5" fill="#8a61ff" opacity="0.7">
+      <rect x="98" y="128" width="112" height="3.5" rx="1.5" fill="#8a61ff" opacity="0.7">
         <animate attributeName="width" values="0;112;112" dur="3s" begin="1.2s" repeatCount="indefinite"/>
       </rect>
-      <rect x="98" y="207" width="60" height="3.5" rx="1.5" fill="#61dafb" opacity="0.7">
+      <rect x="98" y="139" width="60" height="3.5" rx="1.5" fill="#61dafb" opacity="0.7">
         <animate attributeName="width" values="0;60;60" dur="3s" begin="1.6s" repeatCount="indefinite"/>
       </rect>
-      <text x="98" y="226" font-family="monospace" font-size="8" fill="#3fb950">$</text>
-      <rect x="108" y="219" width="5" height="8" rx="1" fill="#3fb950">
+      <text x="98" y="158" font-family="monospace" font-size="8" fill="#3fb950">$</text>
+      <rect x="108" y="151" width="5" height="8" rx="1" fill="#3fb950">
         <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
       </rect>
     </g>
 
     <!-- Center Primary Monitor (Code Editor) -->
     <g id="main-monitor">
-      <!-- Stand -->
-      <rect x="384" y="254" width="32" height="34" fill="#111526"/>
-      <rect x="358" y="286" width="84" height="8" rx="3" fill="#1c223d"/>
-      <!-- Bezel -->
-      <rect x="270" y="84" width="260" height="172" rx="7" fill="#0b0e1a" stroke="#2d365c" stroke-width="1.5"/>
-      <rect x="280" y="94" width="240" height="150" rx="3" fill="url(#screen-bg)"/>
+      <rect x="384" y="184" width="32" height="32" fill="#111526"/>
+      <rect x="358" y="214" width="84" height="8" rx="3" fill="#1c223d"/>
+      <rect x="270" y="24" width="260" height="162" rx="7" fill="#0b0e1a" stroke="#2d365c" stroke-width="1.5"/>
+      <rect x="280" y="34" width="240" height="140" rx="3" fill="url(#screen-bg)"/>
 
       <!-- Editor Top Bar -->
-      <rect x="280" y="94" width="240" height="16" rx="2" fill="#111526"/>
-      <circle cx="291" cy="102" r="2.8" fill="#ff5f56"/>
-      <circle cx="301" cy="102" r="2.8" fill="#ffbd2e"/>
-      <circle cx="311" cy="102" r="2.8" fill="#27c93f"/>
-      <rect x="330" y="99" width="44" height="6" rx="2" fill="#1e2540"/>
-      <rect x="380" y="99" width="38" height="6" rx="2" fill="#161b30"/>
+      <rect x="280" y="34" width="240" height="16" rx="2" fill="#111526"/>
+      <circle cx="291" cy="42" r="2.8" fill="#ff5f56"/>
+      <circle cx="301" cy="42" r="2.8" fill="#ffbd2e"/>
+      <circle cx="311" cy="42" r="2.8" fill="#27c93f"/>
+      <rect x="330" y="39" width="44" height="6" rx="2" fill="#1e2540"/>
+      <rect x="380" y="39" width="38" height="6" rx="2" fill="#161b30"/>
 
       <!-- Editor Sidebar -->
-      <rect x="280" y="110" width="42" height="134" fill="#121629"/>
-      <rect x="287" y="120" width="24" height="3" rx="1" fill="#4d92d3" opacity="0.6"/>
-      <rect x="291" y="130" width="22" height="3" rx="1" fill="#6b7699" opacity="0.5"/>
-      <rect x="291" y="139" width="18" height="3" rx="1" fill="#8a61ff" opacity="0.7"/>
-      <rect x="291" y="148" width="24" height="3" rx="1" fill="#6b7699" opacity="0.5"/>
-      <rect x="287" y="160" width="20" height="3" rx="1" fill="#61dafb" opacity="0.6"/>
-      <rect x="291" y="169" width="25" height="3" rx="1" fill="#6b7699" opacity="0.5"/>
+      <rect x="280" y="50" width="42" height="124" fill="#121629"/>
+      <rect x="287" y="60" width="24" height="3" rx="1" fill="#4d92d3" opacity="0.6"/>
+      <rect x="291" y="70" width="22" height="3" rx="1" fill="#6b7699" opacity="0.5"/>
+      <rect x="291" y="79" width="18" height="3" rx="1" fill="#8a61ff" opacity="0.7"/>
+      <rect x="291" y="88" width="24" height="3" rx="1" fill="#6b7699" opacity="0.5"/>
+      <rect x="287" y="100" width="20" height="3" rx="1" fill="#61dafb" opacity="0.6"/>
+      <rect x="291" y="109" width="25" height="3" rx="1" fill="#6b7699" opacity="0.5"/>
 
-      <!-- Code Lines (animated typing effect) -->
+      <!-- Code Lines -->
       <g id="code-lines">
-        <rect x="334" y="122" width="72" height="3.5" rx="1.5" fill="#8a61ff" opacity="0.85">
+        <rect x="334" y="60" width="72" height="3.5" rx="1.5" fill="#8a61ff" opacity="0.85">
           <animate attributeName="width" values="12;72;72" dur="2.4s" begin="0s" repeatCount="indefinite"/>
         </rect>
-        <rect x="334" y="134" width="118" height="3.5" rx="1.5" fill="#4d92d3" opacity="0.8">
+        <rect x="334" y="71" width="118" height="3.5" rx="1.5" fill="#4d92d3" opacity="0.8">
           <animate attributeName="width" values="12;118;118" dur="2.4s" begin="0.2s" repeatCount="indefinite"/>
         </rect>
-        <rect x="346" y="146" width="96" height="3.5" rx="1.5" fill="#61dafb" opacity="0.8">
+        <rect x="346" y="82" width="96" height="3.5" rx="1.5" fill="#61dafb" opacity="0.8">
           <animate attributeName="width" values="12;96;96" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
         </rect>
-        <rect x="346" y="158" width="64" height="3.5" rx="1.5" fill="#3fb950" opacity="0.8">
+        <rect x="346" y="93" width="64" height="3.5" rx="1.5" fill="#3fb950" opacity="0.8">
           <animate attributeName="width" values="12;64;64" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
         </rect>
-        <rect x="346" y="170" width="128" height="3.5" rx="1.5" fill="#8a61ff" opacity="0.8">
+        <rect x="346" y="104" width="128" height="3.5" rx="1.5" fill="#8a61ff" opacity="0.8">
           <animate attributeName="width" values="12;128;128" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
         </rect>
-        <rect x="334" y="182" width="84" height="3.5" rx="1.5" fill="#61dafb" opacity="0.8">
+        <rect x="334" y="115" width="84" height="3.5" rx="1.5" fill="#61dafb" opacity="0.8">
           <animate attributeName="width" values="12;84;84" dur="2.4s" begin="1.0s" repeatCount="indefinite"/>
         </rect>
-        <rect x="334" y="194" width="136" height="3.5" rx="1.5" fill="#4d92d3" opacity="0.8">
+        <rect x="334" y="126" width="136" height="3.5" rx="1.5" fill="#4d92d3" opacity="0.8">
           <animate attributeName="width" values="12;136;136" dur="2.4s" begin="1.2s" repeatCount="indefinite"/>
         </rect>
-        <rect x="346" y="206" width="88" height="3.5" rx="1.5" fill="#3fb950" opacity="0.8">
+        <rect x="346" y="137" width="88" height="3.5" rx="1.5" fill="#3fb950" opacity="0.8">
           <animate attributeName="width" values="12;88;88" dur="2.4s" begin="1.4s" repeatCount="indefinite"/>
         </rect>
-        <rect x="346" y="218" width="104" height="3.5" rx="1.5" fill="#8a61ff" opacity="0.8">
+        <rect x="346" y="148" width="104" height="3.5" rx="1.5" fill="#8a61ff" opacity="0.8">
           <animate attributeName="width" values="12;104;104" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
         </rect>
-        <rect x="334" y="230" width="54" height="3.5" rx="1.5" fill="#61dafb" opacity="0.85">
+        <rect x="334" y="159" width="54" height="3.5" rx="1.5" fill="#61dafb" opacity="0.85">
           <animate attributeName="width" values="12;54;54" dur="2.4s" begin="1.8s" repeatCount="indefinite"/>
         </rect>
       </g>
 
       <!-- Blinking Cursor -->
-      <rect x="392" y="228" width="5" height="7" rx="1" fill="#ffffff">
+      <rect x="392" y="157" width="5" height="7" rx="1" fill="#ffffff">
         <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <!-- Mechanical Keyboard (on desk mat, cleanly in front of stand) -->
+    <!-- Mechanical Keyboard -->
     <g id="keyboard">
-      <rect x="308" y="302" width="184" height="21" rx="4" fill="#181c30" stroke="#2d365c" stroke-width="1"/>
-      <!-- Row 1 -->
-      <rect x="315" y="306" width="13" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="308" y="230" width="184" height="21" rx="4" fill="#181c30" stroke="#2d365c" stroke-width="1"/>
+      <rect x="315" y="234" width="13" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#4d92d3;url(#key-gradient)" dur="1.4s" begin="0.1s" repeatCount="indefinite"/>
       </rect>
-      <rect x="331" y="306" width="13" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="331" y="234" width="13" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#61dafb;url(#key-gradient)" dur="1.7s" begin="0.6s" repeatCount="indefinite"/>
       </rect>
-      <rect x="347" y="306" width="13" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="347" y="234" width="13" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#8a61ff;url(#key-gradient)" dur="1.3s" begin="0.3s" repeatCount="indefinite"/>
       </rect>
-      <rect x="363" y="306" width="13" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="363" y="234" width="13" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#4d92d3;url(#key-gradient)" dur="1.6s" begin="0.9s" repeatCount="indefinite"/>
       </rect>
-      <rect x="379" y="306" width="13" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="379" y="234" width="13" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#61dafb;url(#key-gradient)" dur="1.2s" begin="0.2s" repeatCount="indefinite"/>
       </rect>
-      <rect x="395" y="306" width="13" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="395" y="234" width="13" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#8a61ff;url(#key-gradient)" dur="1.5s" begin="0.7s" repeatCount="indefinite"/>
       </rect>
-      <rect x="411" y="306" width="13" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="411" y="234" width="13" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#4d92d3;url(#key-gradient)" dur="1.4s" begin="0.4s" repeatCount="indefinite"/>
       </rect>
-      <rect x="427" y="306" width="13" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="427" y="234" width="13" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#61dafb;url(#key-gradient)" dur="1.8s" begin="0.8s" repeatCount="indefinite"/>
       </rect>
-      <rect x="443" y="306" width="13" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="443" y="234" width="13" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#4d92d3;url(#key-gradient)" dur="1.3s" begin="0.5s" repeatCount="indefinite"/>
       </rect>
-      <rect x="459" y="306" width="26" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="459" y="234" width="26" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#8a61ff;url(#key-gradient)" dur="1.5s" begin="1.0s" repeatCount="indefinite"/>
       </rect>
 
-      <!-- Row 2 -->
-      <rect x="315" y="314" width="20" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="315" y="242" width="20" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#4d92d3;url(#key-gradient)" dur="1.6s" begin="0.5s" repeatCount="indefinite"/>
       </rect>
-      <rect x="339" y="314" width="16" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="339" y="242" width="16" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#8a61ff;url(#key-gradient)" dur="1.4s" begin="0.2s" repeatCount="indefinite"/>
       </rect>
-      <rect x="359" y="314" width="82" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="359" y="242" width="82" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#61dafb;url(#key-gradient)" dur="1.9s" begin="0.8s" repeatCount="indefinite"/>
       </rect>
-      <rect x="445" y="314" width="18" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="445" y="242" width="18" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#4d92d3;url(#key-gradient)" dur="1.3s" begin="0.4s" repeatCount="indefinite"/>
       </rect>
-      <rect x="467" y="314" width="18" height="4" rx="1" fill="url(#key-gradient)">
+      <rect x="467" y="242" width="18" height="4" rx="1" fill="url(#key-gradient)">
         <animate attributeName="fill" values="url(#key-gradient);#8a61ff;url(#key-gradient)" dur="1.5s" begin="0.1s" repeatCount="indefinite"/>
       </rect>
     </g>
 
     <!-- Wireless Mouse -->
     <g id="mouse">
-      <rect x="514" y="306" width="26" height="14" rx="7" fill="#1d2238" stroke="#2d365c" stroke-width="1"/>
-      <rect x="525" y="309" width="4" height="3" rx="1" fill="#4d92d3"/>
+      <rect x="514" y="234" width="26" height="14" rx="7" fill="#1d2238" stroke="#2d365c" stroke-width="1"/>
+      <rect x="525" y="237" width="4" height="3" rx="1" fill="#4d92d3"/>
     </g>
 
     <!-- Coffee Mug with Handle & Animated Steam -->
     <g id="coffee">
-      <path d="M 622 282 C 634 282, 634 300, 622 300" fill="none" stroke="#30385c" stroke-width="3.5" stroke-linecap="round"/>
-      <rect x="590" y="274" width="32" height="34" rx="4" fill="#252c4a" stroke="#343d63" stroke-width="1"/>
-      <ellipse cx="606" cy="274" rx="15" ry="3.5" fill="#191e33"/>
-      <ellipse cx="606" cy="274.5" rx="11" ry="2.2" fill="#5c3d2e"/>
-      <!-- Steam lines -->
-      <path d="M 599 267 Q 596 260, 600 253" fill="none" stroke="#61dafb" stroke-width="1.5" stroke-linecap="round" opacity="0.5">
+      <path d="M 622 210 C 634 210, 634 228, 622 228" fill="none" stroke="#30385c" stroke-width="3.5" stroke-linecap="round"/>
+      <rect x="590" y="202" width="32" height="34" rx="4" fill="#252c4a" stroke="#343d63" stroke-width="1"/>
+      <ellipse cx="606" cy="202" rx="15" ry="3.5" fill="#191e33"/>
+      <ellipse cx="606" cy="202.5" rx="11" ry="2.2" fill="#5c3d2e"/>
+      <path d="M 599 195 Q 596 188, 600 181" fill="none" stroke="#61dafb" stroke-width="1.5" stroke-linecap="round" opacity="0.5">
         <animate attributeName="opacity" values="0;0.55;0" dur="2.8s" begin="0s" repeatCount="indefinite"/>
         <animateTransform attributeName="transform" type="translate" values="0 4; 0 -8" dur="2.8s" begin="0s" repeatCount="indefinite"/>
       </path>
-      <path d="M 606 266 Q 609 258, 605 250" fill="none" stroke="#4d92d3" stroke-width="1.5" stroke-linecap="round" opacity="0.5">
+      <path d="M 606 194 Q 609 186, 605 178" fill="none" stroke="#4d92d3" stroke-width="1.5" stroke-linecap="round" opacity="0.5">
         <animate attributeName="opacity" values="0;0.6;0" dur="3.1s" begin="0.9s" repeatCount="indefinite"/>
         <animateTransform attributeName="transform" type="translate" values="0 4; 0 -9" dur="3.1s" begin="0.9s" repeatCount="indefinite"/>
       </path>
-      <path d="M 613 267 Q 610 260, 614 253" fill="none" stroke="#8a61ff" stroke-width="1.5" stroke-linecap="round" opacity="0.5">
+      <path d="M 613 195 Q 610 188, 614 181" fill="none" stroke="#8a61ff" stroke-width="1.5" stroke-linecap="round" opacity="0.5">
         <animate attributeName="opacity" values="0;0.5;0" dur="2.6s" begin="1.7s" repeatCount="indefinite"/>
         <animateTransform attributeName="transform" type="translate" values="0 4; 0 -8" dur="2.6s" begin="1.7s" repeatCount="indefinite"/>
       </path>
     </g>
 
-    <!-- Small Desk Plant (Right) -->
+    <!-- Small Desk Plant -->
     <g id="plant">
-      <polygon points="656,282 686,282 682,308 660,308" fill="#2b3354"/>
-      <rect x="653" y="278" width="36" height="5" rx="2" fill="#364069"/>
-      <path d="M 671 278 C 662 266, 656 264, 659 256 C 664 261, 669 268, 671 278 Z" fill="#2ea043"/>
-      <path d="M 671 278 C 680 265, 686 263, 683 255 C 678 260, 673 268, 671 278 Z" fill="#3fb950"/>
-      <path d="M 671 278 C 667 262, 669 252, 671 247 C 673 252, 675 262, 671 278 Z" fill="#56d364"/>
+      <polygon points="656,210 686,210 682,236 660,236" fill="#2b3354"/>
+      <rect x="653" y="206" width="36" height="5" rx="2" fill="#364069"/>
+      <path d="M 671 206 C 662 194, 656 192, 659 184 C 664 189, 669 196, 671 206 Z" fill="#2ea043"/>
+      <path d="M 671 206 C 680 193, 686 191, 683 183 C 678 188, 673 196, 671 206 Z" fill="#3fb950"/>
+      <path d="M 671 206 C 667 190, 669 180, 671 175 C 673 180, 675 190, 671 206 Z" fill="#56d364"/>
     </g>
 
-    <!-- Floating Code Symbols (balanced across upper canvas) -->
-    <g id="floating-symbols" font-family="monospace" font-size="15" font-weight="bold">
-      <text x="120" y="88" fill="#61dafb" opacity="0.6">
+    <!-- Floating Code Symbols -->
+    <g id="floating-symbols" font-family="monospace" font-size="14" font-weight="bold">
+      <text x="118" y="42" fill="#61dafb" opacity="0.6">
         { }
-        <animate attributeName="y" values="88;74;88" dur="4.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="42;32;42" dur="4.4s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.65;0.25;0.65" dur="4.4s" repeatCount="indefinite"/>
       </text>
-      <text x="206" y="64" fill="#8a61ff" opacity="0.55">
+      <text x="206" y="38" fill="#8a61ff" opacity="0.55">
         &lt;/&gt;
-        <animate attributeName="y" values="64;52;64" dur="5.2s" begin="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="38;28;38" dur="5.2s" begin="0.8s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.55;0.2;0.55" dur="5.2s" begin="0.8s" repeatCount="indefinite"/>
       </text>
-      <text x="580" y="78" fill="#4d92d3" opacity="0.65">
+      <text x="582" y="48" fill="#4d92d3" opacity="0.65">
         0x42
-        <animate attributeName="y" values="78;64;78" dur="4.8s" begin="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="48;36;48" dur="4.8s" begin="0.4s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.65;0.25;0.65" dur="4.8s" begin="0.4s" repeatCount="indefinite"/>
       </text>
-      <text x="652" y="128" fill="#3fb950" opacity="0.55">
+      <text x="654" y="92" fill="#3fb950" opacity="0.55">
         *ptr
-        <animate attributeName="y" values="128;114;128" dur="5.5s" begin="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="92;80;92" dur="5.5s" begin="1.2s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.55;0.2;0.55" dur="5.5s" begin="1.2s" repeatCount="indefinite"/>
       </text>
-      <text x="615" y="182" fill="#8a61ff" opacity="0.55">
+      <text x="612" y="136" fill="#8a61ff" opacity="0.55">
         [ ]
-        <animate attributeName="y" values="182;168;182" dur="4.2s" begin="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="136;124;136" dur="4.2s" begin="1.6s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.55;0.2;0.55" dur="4.2s" begin="1.6s" repeatCount="indefinite"/>
       </text>
     </g>
