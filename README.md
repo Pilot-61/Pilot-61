@@ -1,72 +1,42 @@
 <h1 align="center">Mohammed Amine Es-salhi</h1>
+
 <p align="center">
-  <strong>Software Engineer Graduate from 1337 (42 Network) | Full-Stack Web Developer Intern at Menara Prefa</strong>
+  Software Engineer Graduate from <strong>1337 (42 Network)</strong> · Full-Stack Web Developer Intern at <strong>Menara Prefa</strong>
 </p>
 
 <p align="center">
-  <img src="./developer-animation.svg" alt="Animated developer workspace" width="800" height="400" />
-</p>
-
-## About Me
-
-I'm a Software Engineer graduate from **1337 (42 Network)** in Morocco, currently working as a **Full-Stack Web Developer Intern at Menara Prefa**, bridging low-level systems engineering with modern web development.
-
-- 🎓 Software Engineer graduate from **1337 (42 Network)**
-- 💼 Full-Stack Web Developer Intern at **Menara Prefa**
-- 🌱 Experienced in **C, C++, and modern full-stack web technologies**
-- 🎮 Built **raycasting-based 3D game engines** and full-stack web applications
-- 🤝 Open to collaborating on interesting open-source and engineering projects
-
-## Connect With Me
-
-<p align="left">
   <a href="https://www.linkedin.com/in/essalhi-mohammed-amine-2056a821b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:jfeer55@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://instagram.com/___essalhi">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=Pilot-61&style=flat-square&color=0e75b6" alt="Profile views" />
 </p>
 
-## Technical Skills
-
-### Languages
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<p align="center">
+  <img src="./developer-animation.svg" alt="Developer workspace" width="800" height="400" />
 </p>
 
-### Frontend
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-</p>
+## About
 
-### Backend & Databases
-<p align="left">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-</p>
+Based in Morocco. I graduated from **1337 (42 Network)** and currently intern as a **Full-Stack Web Developer** at **Menara Prefa**.
 
-### Tools & Technologies
-<p align="left">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-</p>
+My work spans low-level C/C++ projects from 1337—including raycasting 3D engines—and full-stack web applications built with React, Next.js, and Laravel.
 
-## GitHub Stats
+## Tech Stack
+
+| | |
+| :--- | :--- |
+| **Languages** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
+| **Backend & DB** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| **Tools** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
+
+## Activity
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=Pilot-61&show_icons=true&count_private=true&locale=en&theme=tokyonight&hide_border=true" alt="Pilot-61 GitHub Stats" height="170" />
@@ -79,8 +49,4 @@ I'm a Software Engineer graduate from **1337 (42 Network)** in Morocco, currentl
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pilot-61/Pilot-61/refs/heads/output/github-contribution-grid-snake.svg" />
     <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Pilot-61/Pilot-61/refs/heads/output/github-contribution-grid-snake.svg" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pilot-61&style=for-the-badge&color=0e75b6" alt="Profile views" />
 </p>
