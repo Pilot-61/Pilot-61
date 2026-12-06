@@ -68,15 +68,15 @@ I'm a full-stack developer from Morocco studying software engineering at **42 Sc
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pilot-61&show_icons=true&count_private=true&locale=en&theme=tokyonight&hide_border=true" alt="Pilot-61 GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pilot-61&layout=compact&locale=en&theme=tokyonight&hide_border=true" alt="Pilot-61 Top Languages" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Pilot-61&show_icons=true&count_private=true&locale=en&theme=tokyonight&hide_border=true" alt="Pilot-61 GitHub Stats" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Pilot-61&layout=compact&locale=en&theme=tokyonight&hide_border=true" alt="Pilot-61 Top Languages" height="170" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pilot-61/Pilot-61/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pilot-61/Pilot-61/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Pilot-61/Pilot-61/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pilot-61/Pilot-61/refs/heads/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pilot-61/Pilot-61/refs/heads/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Pilot-61/Pilot-61/refs/heads/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
