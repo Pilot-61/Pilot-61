@@ -1,7 +1,7 @@
 <h1 align="center">Mohammed Amine Es-salhi</h1>
 
 <p align="center">
-  Software Engineer Graduate from <strong>1337 (42 Network)</strong> · Full-Stack Web Developer Intern at <strong>Menara Prefa</strong>
+  Software Engineer Graduate from <strong>1337 (42 Network)</strong> · Full-Stack Web Developer
 </p>
 
 <p align="center">
