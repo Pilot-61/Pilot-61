@@ -26,7 +26,7 @@
 
 ## About
 
-Based in Morocco. I graduated from **1337 (42 Network)** and currently intern as a **Full-Stack Web Developer** at **Menara Prefa**.
+Based in Morocco. I graduated from **1337 (42 Network)** and currently a **Full-Stack Web Developer**
 
 My work spans low-level C/C++ projects from 1337—including raycasting 3D engines—and full-stack web applications built with TypeScript, React, Next.js, and Laravel.
 
